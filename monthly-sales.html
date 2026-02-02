@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Monthly Sales</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="sales-body">
+<h1 class="sales-title">📊 Monthly Sales Report</h1>
+<div id="salesContainer"></div>
+<br>
+<center>
+  <button class="download-btn" onclick="downloadPDF()">Download PDF</button>
+</center>
+<script src="js/monthlySales.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+function downloadPDF() {
+  // const { jsPDF } = window.jspdf;
+  // const doc = new jsPDF();
+  // doc.html(document.getElementById("salesContainer"), {
+  //   callback: function (doc) {
+  //     doc.save("monthly_sales.pdf");
+  //   },
+  //   x:10,
+  //   y:10
+  // });
+  window.print();
+}
+</script>
+
+</body>
+</html>

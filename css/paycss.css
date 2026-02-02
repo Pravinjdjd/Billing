@@ -1,0 +1,79 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Page background */
+.pay-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #11998e, #38ef7d);
+}
+
+/* Card container */
+.pay-page body {
+  background: transparent;
+}
+
+.pay-page > * {
+  text-align: center;
+}
+
+/* Main card */
+.pay-page .card {
+  background: #ffffff;
+  padding: 30px 25px;
+  border-radius: 16px;
+  width: 320px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Headings */
+.pay-page h2 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.pay-page h1 {
+  color: #11998e;
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+/* QR Image */
+#qr {
+  width: 260px;
+  height: 260px;
+  margin: 15px auto;
+  border: 2px dashed #38ef7d;
+  border-radius: 12px;
+  padding: 10px;
+}
+
+/* Payment text */
+.pay-page p {
+  color: #555;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* Back link */
+.pay-page a {
+  display: inline-block;
+  margin-top: 18px;
+  text-decoration: none;
+  color: #ffffff;
+  background: #11998e;
+  padding: 10px 18px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.pay-page a:hover {
+  background: #0f857a;
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pay Now</title>
+  <link rel="stylesheet" href="css/paycss.css">
+</head>
+<body class="pay-page">
+
+  <div class="card">
+    <h2>💰 Payable Amount</h2>
+    <h1>₹ <span id="amount"></span></h1>
+
+    <img id="qr">
+
+    <p>Google Pay / PhonePe / Paytm</p>
+
+    <a href="index.html">⬅ Back</a>
+  </div>
+
+<script>
+  const amount = localStorage.getItem("payAmount") || 0;
+  document.getElementById("amount").innerText = amount;
+
+  const upiId = "rajpravinkumarselva@okicici";
+  const name = "South Indian Restaurant";
+
+  const upiURL =
+    `upi://pay?pa=${upiId}&pn=${encodeURIComponent(name)}&am=${amount}&cu=INR`;
+
+  document.getElementById("qr").src =
+    `https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=${encodeURIComponent(upiURL)}`;
+</script>
+
+</body>
+
+</html>
